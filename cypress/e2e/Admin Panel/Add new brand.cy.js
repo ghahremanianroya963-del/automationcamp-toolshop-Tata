@@ -1,24 +1,40 @@
-describe('Admin - Add Brand', () => {
+describe('Add New Brand E2E Test', () => {
+  it('should log in and add a new brand with a unique name/slug', () => {
+    // Generate a unique name and slug for this test run
+    const uniqueTimestamp = Date.now();
+    const brandName = `Unique Brand ${uniqueTimestamp}`;
+    const brandSlug = `unique-brand-${uniqueTimestamp}`; // Assuming slug generation logic matches this format
 
-  it('Admin can add a new brand', () => {
+    // 1. Visit the login page
+    cy.visit('/auth/login');
 
-    cy.visit('/login')
+    // 2. Fill in login credentials and submit
+    cy.get('[data-testid="email"]').type('admin@automationcamp.org');
+    cy.get('[data-testid="password"]').type('welcome01');
+    cy.get('[data-testid="login-submit"]').click();
 
-    cy.get('#email').type('admin@automationcamp.org')
-    cy.get('#password').type('password123')
-    cy.get('button[type="submit"]').click()
+    // 3. Verify successful login
+    cy.url().should('not.include', '/auth/login');
 
-    cy.visit('/admin/brands')
+    // 4. Navigate to the brands page
+    cy.visit('/admin/brands');
 
-    cy.contains('Add Brand').click()
+    // 5. Click the "Add Brand" button
+    cy.get('[data-testid="add-brand"]').click();
 
-    const brandName = 'TestBrand' + Date.now()
+    // 6. Fill in the brand name with the unique name
+    cy.get('[data-testid="brand-name"]').type(brandName);
 
-    cy.get('input[name="name"]').type(brandName)
-    cy.contains('Save').click()
+    // 7. Optional: If the slug field is editable and you need to ensure uniqueness,
+    //    you might need to uncomment and adjust this line.
+    //    First, find the correct data-testid for the slug input field.
+    // cy.get('[data-testid="slug-field"]').clear().type(brandSlug);
 
-    cy.contains(brandName).should('be.visible')
+    // 8. Click the "Create" button using the correct data-testid
+    cy.get('[data-testid="submit-brand"]').click();
 
-  })
-
-})
+    // 9. Verify the brand was added using the unique name
+    // This check is more reliable now because the name is unique.
+    cy.contains(brandName).should('be.visible');
+  });
+});

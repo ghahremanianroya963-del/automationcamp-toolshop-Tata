@@ -94,6 +94,25 @@
       "postal_code": "",
       "failed_login_attempts": 0,
       "created_at": "2026-06-03T07:53:54.618Z"
+    },
+    {
+      "id": "user-89f3895f-3bde-4026-8e1a-2b9421b55aa1",
+      "first_name": "roya",
+      "last_name": "tata",
+      "email": "roya.tata@gmail.com",
+      "password": "$2a$10$S3xi7I6dDoTdgJ0nSE1d0ezMazN9Gdo0sYPbfzPEYf2gzAkJVXpdS",
+      "role": "user",
+      "enabled": false,
+      "phone": "",
+      "dob": "",
+      "street": "",
+      "house_number": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "postal_code": "",
+      "failed_login_attempts": 0,
+      "created_at": "2026-06-03T12:08:20.440Z"
     }
   ],
   "brands": [
@@ -150,6 +169,36 @@
       "name": "Samsung-1780485088147",
       "slug": "samsung-1780485088147",
       "created_at": "2026-06-03T11:11:28.803Z"
+    },
+    {
+      "id": "brand-1d0c0590-2f72-4217-b199-d306d2eac860",
+      "name": "Samsung-1780486927016",
+      "slug": "samsung-1780486927016",
+      "created_at": "2026-06-03T11:42:07.742Z"
+    },
+    {
+      "id": "brand-24c710a6-aea1-41b2-8344-35123d1736bc",
+      "name": "Samsung-1780487369249",
+      "slug": "samsung-1780487369249",
+      "created_at": "2026-06-03T11:49:29.950Z"
+    },
+    {
+      "id": "brand-582bf7a0-c87c-49c7-b2f5-df46e3ef64d4",
+      "name": "My New Awesome Brand",
+      "slug": "my-new-awesome-brand",
+      "created_at": "2026-06-03T11:55:24.761Z"
+    },
+    {
+      "id": "brand-3a1792cc-ccdc-442d-adb7-b5b8736a61fc",
+      "name": "Unique Brand 1780487811327",
+      "slug": "unique-brand-1780487811327",
+      "created_at": "2026-06-03T11:56:53.734Z"
+    },
+    {
+      "id": "brand-eb544a43-c654-42fb-bc81-b2256f7ba530",
+      "name": "Unique Brand 1780487821040",
+      "slug": "unique-brand-1780487821040",
+      "created_at": "2026-06-03T11:57:03.303Z"
     }
   ],
   "categories": [
@@ -519,6 +568,21 @@
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-7f531fd3-45f8-40d2-8121-59101374a172",
+      "name": "Drill-Machine-1780486017361",
+      "description": "A powerful professional drill machine for heavy duty work.",
+      "stock": 10,
+      "price": 245,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_rental": true,
+      "is_location_offer": false,
+      "co2_rating": "C",
+      "image": "https://helpers.com/drill.jpg",
+      "specs": [],
+      "created_at": "2026-06-03T11:27:00.713Z"
     },
     {
       "id": "prod-7",
@@ -914,6 +978,51 @@
       "created_at": "2024-01-01T00:00:00Z"
     },
     {
+      "id": "prod-9beecf3c-c625-441d-a3d8-5b062ced1d96",
+      "name": "Test-Product-1780486881098",
+      "description": "High quality industrial product.",
+      "stock": 10,
+      "price": 199,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_rental": false,
+      "is_location_offer": false,
+      "co2_rating": "C",
+      "image": "https://placehold.co/300x200/cccccc/333333?text=Test-Product-1780486881098",
+      "specs": [],
+      "created_at": "2026-06-03T11:41:24.991Z"
+    },
+    {
+      "id": "prod-ab85509c-8b75-4e9a-bfdf-016ad6c77776",
+      "name": "Test-Product-1780486935786",
+      "description": "High quality industrial product.",
+      "stock": 10,
+      "price": 199,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_rental": false,
+      "is_location_offer": false,
+      "co2_rating": "C",
+      "image": "https://placehold.co/300x200/cccccc/333333?text=Test-Product-1780486935786",
+      "specs": [],
+      "created_at": "2026-06-03T11:42:19.652Z"
+    },
+    {
+      "id": "prod-d7781a66-6cd1-41b9-b0ee-4b58c1eacbdc",
+      "name": "Test-Product-1780487357116",
+      "description": "High quality industrial product.",
+      "stock": 10,
+      "price": 199,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_rental": false,
+      "is_location_offer": false,
+      "co2_rating": "C",
+      "image": "https://placehold.co/300x200/cccccc/333333?text=Test-Product-1780487357116",
+      "specs": [],
+      "created_at": "2026-06-03T11:49:20.779Z"
+    },
+    {
       "id": "prod-17",
       "name": "Toolbox 20\" Steel",
       "description": "Sturdy 20-inch steel toolbox with cantilever tray and two-tier storage. Rust-resistant powder-coat finish. Large capacity for storing hand tools and accessories.",
@@ -1031,24 +1140,23 @@
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-7f531fd3-45f8-40d2-8121-59101374a172",
-      "name": "Drill-Machine-1780486017361",
-      "description": "A powerful professional drill machine for heavy duty work.",
-      "stock": 10,
-      "price": 245,
-      "brand_id": "brand-1",
-      "category_id": "cat-1",
-      "is_rental": true,
-      "is_location_offer": false,
-      "co2_rating": "C",
-      "image": "https://helpers.com/drill.jpg",
-      "specs": [],
-      "created_at": "2026-06-03T11:27:00.713Z"
     }
   ],
-  "carts": [],
+  "carts": [
+    {
+      "id": "7a9bae64-29be-4c41-97d5-21390bc3fd8b",
+      "items": [
+        {
+          "id": "4a561c68-33c6-4f87-9e01-01533f6c1ac4",
+          "product_id": "prod-1",
+          "quantity": 1,
+          "discount_percentage": 0,
+          "unit_price": 12.99
+        }
+      ],
+      "created_at": "2026-06-03T11:41:09.353Z"
+    }
+  ],
   "invoices": [
     {
       "id": "inv-5",
@@ -1068,7 +1176,7 @@
       "subtotal": 64.98,
       "discount_amount": 0,
       "total": 64.98,
-      "status": "AWAITING_SHIPMENT",
+      "status": "SHIPPED",
       "status_message": "Ready to ship",
       "items": [
         {
