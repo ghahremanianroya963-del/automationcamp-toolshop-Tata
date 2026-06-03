@@ -1031,6 +1031,21 @@
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-7f531fd3-45f8-40d2-8121-59101374a172",
+      "name": "Drill-Machine-1780486017361",
+      "description": "A powerful professional drill machine for heavy duty work.",
+      "stock": 10,
+      "price": 245,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_rental": true,
+      "is_location_offer": false,
+      "co2_rating": "C",
+      "image": "https://helpers.com/drill.jpg",
+      "specs": [],
+      "created_at": "2026-06-03T11:27:00.713Z"
     }
   ],
   "carts": [],
