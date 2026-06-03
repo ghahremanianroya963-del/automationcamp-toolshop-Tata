@@ -126,6 +126,30 @@
       "name": "GripMaster",
       "slug": "gripmaster",
       "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "brand-d62e4b8f-c68f-4d7a-93ff-5e0e9d748b03",
+      "name": "Samsung",
+      "slug": "samsung",
+      "created_at": "2026-06-03T11:08:53.159Z"
+    },
+    {
+      "id": "brand-334cd1f1-1056-4e76-8245-d11d498b44cb",
+      "name": "Samsung-1780485039192",
+      "slug": "samsung-1780485039192",
+      "created_at": "2026-06-03T11:10:39.927Z"
+    },
+    {
+      "id": "brand-42ce89ec-1cd2-4733-a8ce-cc2ab7611109",
+      "name": "Samsung-1780485048698",
+      "slug": "samsung-1780485048698",
+      "created_at": "2026-06-03T11:10:49.443Z"
+    },
+    {
+      "id": "brand-7c03acb5-5f2a-4b84-bc4f-2d228ccc9368",
+      "name": "Samsung-1780485088147",
+      "slug": "samsung-1780485088147",
+      "created_at": "2026-06-03T11:11:28.803Z"
     }
   ],
   "categories": [
