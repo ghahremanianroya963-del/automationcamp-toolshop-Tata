@@ -35,7 +35,7 @@
       "state": "IL",
       "country": "US",
       "postal_code": "62701",
-      "failed_login_attempts": 0,
+      "failed_login_attempts": 2,
       "created_at": "2024-01-05T00:00:00Z"
     },
     {
@@ -75,6 +75,25 @@
       "postal_code": "73301",
       "failed_login_attempts": 0,
       "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "user-88508cb1-a27a-4abe-b54c-f7f65e3fd73a",
+      "first_name": "Test",
+      "last_name": "User",
+      "email": "user_1780473231859@automationcamp.org",
+      "password": "$2a$10$L/FrHfnOxEQaE2htKyZ67u9kEkPGxOpCrll4xACoEyJzzakNEgf8u",
+      "role": "user",
+      "enabled": true,
+      "phone": "09120000000",
+      "dob": "1995-01-01",
+      "street": "",
+      "house_number": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "postal_code": "",
+      "failed_login_attempts": 0,
+      "created_at": "2026-06-03T07:53:54.618Z"
     }
   ],
   "brands": [
@@ -225,32 +244,63 @@
   ],
   "products": [
     {
-      "id": "prod-1",
-      "name": "Claw Hammer 16oz",
-      "description": "A versatile 16oz claw hammer with fiberglass handle for reduced vibration. Perfect for framing, nailing, and demolition work. The curved claw allows easy nail removal.",
-      "stock": 50,
-      "price": 12.99,
+      "id": "prod-9",
+      "name": "Adjustable Wrench 10\"",
+      "description": "10-inch adjustable wrench with wide jaw opening of up to 32mm. Smooth jaw adjustment mechanism. Drop-forged chrome vanadium steel for durability.",
+      "stock": 55,
+      "price": 16.99,
       "brand_id": "brand-1",
-      "category_id": "cat-2",
+      "category_id": "cat-1",
       "is_location_offer": false,
       "is_rental": false,
       "co2_rating": "B",
-      "image": "/assets/img/products/hammer01.jpeg",
+      "image": "/assets/img/products/wrench01.jpeg",
       "specs": [
         {
-          "name": "Weight",
-          "value": "16",
-          "unit": "oz"
+          "name": "Length",
+          "value": "10",
+          "unit": "\""
         },
         {
-          "name": "Handle Length",
-          "value": "340",
+          "name": "Max Jaw Opening",
+          "value": "32",
           "unit": "mm"
         },
         {
           "name": "Material",
-          "value": "Fiberglass",
+          "value": "Chrome Vanadium",
           "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-15",
+      "name": "Angle Grinder 115mm 850W",
+      "description": "850W angle grinder with 115mm disc and tool-free disc changing. Side handle for two-handed operation. Suitable for cutting, grinding, and polishing metal and stone.",
+      "stock": 22,
+      "price": 59.99,
+      "brand_id": "brand-2",
+      "category_id": "cat-9",
+      "is_location_offer": false,
+      "is_rental": true,
+      "co2_rating": "D",
+      "image": "/assets/img/products/sander03.jpeg",
+      "specs": [
+        {
+          "name": "Power",
+          "value": "850",
+          "unit": "W"
+        },
+        {
+          "name": "Disc Diameter",
+          "value": "115",
+          "unit": "mm"
+        },
+        {
+          "name": "No-load Speed",
+          "value": "11000",
+          "unit": "rpm"
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
@@ -287,17 +337,53 @@
       "created_at": "2024-01-01T00:00:00Z"
     },
     {
-      "id": "prod-3",
-      "name": "Rubber Mallet",
-      "description": "16oz rubber mallet with a durable white rubber head. Safe for use on wood surfaces, tiles, and soft materials without leaving marks.",
-      "stock": 40,
-      "price": 9.99,
+      "id": "prod-13",
+      "name": "Circular Saw 7-1/4\"",
+      "description": "Powerful 1800W circular saw with 7-1/4\" blade and 0-56° bevel adjustment. Includes a carbide-tipped 24-tooth blade. Dust blower keeps cutting line clear.",
+      "stock": 12,
+      "price": 129.99,
+      "brand_id": "brand-2",
+      "category_id": "cat-8",
+      "is_location_offer": false,
+      "is_rental": true,
+      "co2_rating": "E",
+      "image": "/assets/img/products/saw01.jpeg",
+      "specs": [
+        {
+          "name": "Power",
+          "value": "1800",
+          "unit": "W"
+        },
+        {
+          "name": "Blade Diameter",
+          "value": "7-1/4",
+          "unit": "\""
+        },
+        {
+          "name": "Max Cutting Depth (90°)",
+          "value": "65",
+          "unit": "mm"
+        },
+        {
+          "name": "Bevel Angle",
+          "value": "0-56",
+          "unit": "°"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-1",
+      "name": "Claw Hammer 16oz",
+      "description": "A versatile 16oz claw hammer with fiberglass handle for reduced vibration. Perfect for framing, nailing, and demolition work. The curved claw allows easy nail removal.",
+      "stock": 50,
+      "price": 12.99,
       "brand_id": "brand-1",
       "category_id": "cat-2",
       "is_location_offer": false,
       "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/hammer03.jpeg",
+      "co2_rating": "B",
+      "image": "/assets/img/products/hammer01.jpeg",
       "specs": [
         {
           "name": "Weight",
@@ -305,39 +391,13 @@
           "unit": "oz"
         },
         {
-          "name": "Head Material",
-          "value": "Rubber",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-4",
-      "name": "Long Nose Pliers 6\"",
-      "description": "Precision long nose pliers with spring-loaded action for reduced hand fatigue. Excellent for electrical work, jewelry making, and reaching tight spaces.",
-      "stock": 60,
-      "price": 9.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-3",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/pliers01.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "6",
-          "unit": "\""
+          "name": "Handle Length",
+          "value": "340",
+          "unit": "mm"
         },
         {
           "name": "Material",
-          "value": "Chrome Vanadium Steel",
-          "unit": ""
-        },
-        {
-          "name": "Grip",
-          "value": "Anti-slip",
+          "value": "Fiberglass",
           "unit": ""
         }
       ],
@@ -364,151 +424,6 @@
         {
           "name": "Material",
           "value": "Drop Forged Steel",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-6",
-      "name": "Phillips Screwdriver Set (6pc)",
-      "description": "6-piece Phillips head screwdriver set with sizes PH0 through PH4. Magnetic tips for easy screw placement. Ergonomic non-slip handles in bright orange.",
-      "stock": 80,
-      "price": 11.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-4",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/screwdriver01.jpeg",
-      "specs": [
-        {
-          "name": "Pieces",
-          "value": "6",
-          "unit": ""
-        },
-        {
-          "name": "Sizes",
-          "value": "PH0-PH4",
-          "unit": ""
-        },
-        {
-          "name": "Handle",
-          "value": "Ergonomic non-slip",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-7",
-      "name": "Flathead Screwdriver Set (5pc)",
-      "description": "5-piece flathead screwdriver set with blade widths from 3mm to 10mm. Hardened steel blades with precision tips. Great for electronics and general repair.",
-      "stock": 70,
-      "price": 10.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-4",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/screwdriver02.jpeg",
-      "specs": [
-        {
-          "name": "Pieces",
-          "value": "5",
-          "unit": ""
-        },
-        {
-          "name": "Blade Widths",
-          "value": "3-10",
-          "unit": "mm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-8",
-      "name": "Wood Chisel Set (4pc)",
-      "description": "Professional 4-piece wood chisel set with high-carbon steel blades and solid ash handles. Includes 6mm, 12mm, 19mm, and 25mm chisels. Sharp from the factory.",
-      "stock": 25,
-      "price": 29.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-5",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/chisels01.jpeg",
-      "specs": [
-        {
-          "name": "Pieces",
-          "value": "4",
-          "unit": ""
-        },
-        {
-          "name": "Blade Sizes",
-          "value": "6, 12, 19, 25",
-          "unit": "mm"
-        },
-        {
-          "name": "Steel",
-          "value": "High-carbon",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-9",
-      "name": "Adjustable Wrench 10\"",
-      "description": "10-inch adjustable wrench with wide jaw opening of up to 32mm. Smooth jaw adjustment mechanism. Drop-forged chrome vanadium steel for durability.",
-      "stock": 55,
-      "price": 16.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-1",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/wrench01.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "10",
-          "unit": "\""
-        },
-        {
-          "name": "Max Jaw Opening",
-          "value": "32",
-          "unit": "mm"
-        },
-        {
-          "name": "Material",
-          "value": "Chrome Vanadium",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-10",
-      "name": "Utility Knife with 10 Blades",
-      "description": "Heavy-duty retractable utility knife with ergonomic rubber grip handle. Includes 10 replacement SK5 steel blades. Auto-lock blade mechanism for safety.",
-      "stock": 90,
-      "price": 7.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-1",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/fasteners01.jpeg",
-      "specs": [
-        {
-          "name": "Blade Material",
-          "value": "SK5 Steel",
-          "unit": ""
-        },
-        {
-          "name": "Replacement Blades",
-          "value": "10",
           "unit": ""
         }
       ],
@@ -551,6 +466,63 @@
       "created_at": "2024-01-01T00:00:00Z"
     },
     {
+      "id": "prod-21",
+      "name": "Digital Vernier Caliper",
+      "description": "150mm digital vernier caliper with large LCD display. Measures internal, external, depth, and step dimensions. Resolution 0.01mm. Auto power-off. Stainless steel construction.",
+      "stock": 50,
+      "price": 34.99,
+      "brand_id": "brand-4",
+      "category_id": "cat-14",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "A",
+      "image": "/assets/img/products/measure01.jpeg",
+      "specs": [
+        {
+          "name": "Range",
+          "value": "0-150",
+          "unit": "mm"
+        },
+        {
+          "name": "Resolution",
+          "value": "0.01",
+          "unit": "mm"
+        },
+        {
+          "name": "Accuracy",
+          "value": "±0.02",
+          "unit": "mm"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-7",
+      "name": "Flathead Screwdriver Set (5pc)",
+      "description": "5-piece flathead screwdriver set with blade widths from 3mm to 10mm. Hardened steel blades with precision tips. Great for electronics and general repair.",
+      "stock": 70,
+      "price": 10.99,
+      "brand_id": "brand-5",
+      "category_id": "cat-4",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "A",
+      "image": "/assets/img/products/screwdriver02.jpeg",
+      "specs": [
+        {
+          "name": "Pieces",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "name": "Blade Widths",
+          "value": "3-10",
+          "unit": "mm"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
       "id": "prod-12",
       "name": "Hammer Drill 800W",
       "description": "Corded 800W hammer drill with variable speed trigger and depth stop. Ideal for drilling into concrete, brick, and masonry. SDS+ chuck for easy bit changes.",
@@ -577,166 +549,6 @@
           "name": "Max Drilling Diameter (Concrete)",
           "value": "26",
           "unit": "mm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-13",
-      "name": "Circular Saw 7-1/4\"",
-      "description": "Powerful 1800W circular saw with 7-1/4\" blade and 0-56° bevel adjustment. Includes a carbide-tipped 24-tooth blade. Dust blower keeps cutting line clear.",
-      "stock": 12,
-      "price": 129.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-8",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "E",
-      "image": "/assets/img/products/saw01.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "1800",
-          "unit": "W"
-        },
-        {
-          "name": "Blade Diameter",
-          "value": "7-1/4",
-          "unit": "\""
-        },
-        {
-          "name": "Max Cutting Depth (90°)",
-          "value": "65",
-          "unit": "mm"
-        },
-        {
-          "name": "Bevel Angle",
-          "value": "0-56",
-          "unit": "°"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-14",
-      "name": "Jigsaw 600W",
-      "description": "Variable speed 600W jigsaw with pendulum action for faster cuts. Accepts T-shank blades. Orbital action for cutting curves in wood, metal, and plastic.",
-      "stock": 18,
-      "price": 79.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-8",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "D",
-      "image": "/assets/img/products/saw02.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "600",
-          "unit": "W"
-        },
-        {
-          "name": "Stroke Length",
-          "value": "26",
-          "unit": "mm"
-        },
-        {
-          "name": "Blade Type",
-          "value": "T-Shank",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-15",
-      "name": "Angle Grinder 115mm 850W",
-      "description": "850W angle grinder with 115mm disc and tool-free disc changing. Side handle for two-handed operation. Suitable for cutting, grinding, and polishing metal and stone.",
-      "stock": 22,
-      "price": 59.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-9",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "D",
-      "image": "/assets/img/products/sander03.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "850",
-          "unit": "W"
-        },
-        {
-          "name": "Disc Diameter",
-          "value": "115",
-          "unit": "mm"
-        },
-        {
-          "name": "No-load Speed",
-          "value": "11000",
-          "unit": "rpm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-16",
-      "name": "Random Orbital Sander 125mm",
-      "description": "300W random orbital sander with 125mm pad and dust collection bag. Variable speed from 7,000-12,000 OPM. Compatible with hook-and-loop sanding discs.",
-      "stock": 28,
-      "price": 49.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-10",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "C",
-      "image": "/assets/img/products/sander01.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "300",
-          "unit": "W"
-        },
-        {
-          "name": "Pad Diameter",
-          "value": "125",
-          "unit": "mm"
-        },
-        {
-          "name": "OPM Range",
-          "value": "7000-12000",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-17",
-      "name": "Toolbox 20\" Steel",
-      "description": "Sturdy 20-inch steel toolbox with cantilever tray and two-tier storage. Rust-resistant powder-coat finish. Large capacity for storing hand tools and accessories.",
-      "stock": 30,
-      "price": 39.99,
-      "brand_id": "brand-3",
-      "category_id": "cat-12",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "C",
-      "image": "/assets/img/products/toolcabinet01.jpeg",
-      "specs": [
-        {
-          "name": "Size",
-          "value": "20",
-          "unit": "\""
-        },
-        {
-          "name": "Material",
-          "value": "Steel",
-          "unit": ""
-        },
-        {
-          "name": "Capacity",
-          "value": "35",
-          "unit": "L"
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
@@ -773,155 +585,124 @@
       "created_at": "2024-01-01T00:00:00Z"
     },
     {
-      "id": "prod-19",
-      "name": "Wall Mount Tool Organizer",
-      "description": "Steel wall-mount tool organizer panel (600x400mm) with 24 hooks. Powder-coated finish. Easy installation with all mounting hardware included. Great for garage organization.",
-      "stock": 25,
-      "price": 49.99,
-      "brand_id": "brand-3",
-      "category_id": "cat-11",
+      "id": "prod-14",
+      "name": "Jigsaw 600W",
+      "description": "Variable speed 600W jigsaw with pendulum action for faster cuts. Accepts T-shank blades. Orbital action for cutting curves in wood, metal, and plastic.",
+      "stock": 18,
+      "price": 79.99,
+      "brand_id": "brand-2",
+      "category_id": "cat-8",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "D",
+      "image": "/assets/img/products/saw02.jpeg",
+      "specs": [
+        {
+          "name": "Power",
+          "value": "600",
+          "unit": "W"
+        },
+        {
+          "name": "Stroke Length",
+          "value": "26",
+          "unit": "mm"
+        },
+        {
+          "name": "Blade Type",
+          "value": "T-Shank",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-4",
+      "name": "Long Nose Pliers 6\"",
+      "description": "Precision long nose pliers with spring-loaded action for reduced hand fatigue. Excellent for electrical work, jewelry making, and reaching tight spaces.",
+      "stock": 60,
+      "price": 9.99,
+      "brand_id": "brand-5",
+      "category_id": "cat-3",
       "is_location_offer": false,
       "is_rental": false,
       "co2_rating": "B",
-      "image": "/assets/img/products/workbench01.jpeg",
-      "specs": [
-        {
-          "name": "Dimensions",
-          "value": "600x400",
-          "unit": "mm"
-        },
-        {
-          "name": "Hooks",
-          "value": "24",
-          "unit": ""
-        },
-        {
-          "name": "Max Load",
-          "value": "30",
-          "unit": "kg"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-20",
-      "name": "Rolling Tool Cabinet 26\"",
-      "description": "26-inch 5-drawer rolling tool cabinet with ball-bearing slides and central locking. Heavy-duty steel construction. 4 castors (2 locking). 400 kg load capacity.",
-      "stock": 8,
-      "price": 249.99,
-      "brand_id": "brand-3",
-      "category_id": "cat-11",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "E",
-      "image": "/assets/img/products/toolcabinet02.jpeg",
-      "specs": [
-        {
-          "name": "Width",
-          "value": "26",
-          "unit": "\""
-        },
-        {
-          "name": "Drawers",
-          "value": "5",
-          "unit": ""
-        },
-        {
-          "name": "Load Capacity",
-          "value": "400",
-          "unit": "kg"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-21",
-      "name": "Digital Vernier Caliper",
-      "description": "150mm digital vernier caliper with large LCD display. Measures internal, external, depth, and step dimensions. Resolution 0.01mm. Auto power-off. Stainless steel construction.",
-      "stock": 50,
-      "price": 34.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-14",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/measure01.jpeg",
-      "specs": [
-        {
-          "name": "Range",
-          "value": "0-150",
-          "unit": "mm"
-        },
-        {
-          "name": "Resolution",
-          "value": "0.01",
-          "unit": "mm"
-        },
-        {
-          "name": "Accuracy",
-          "value": "±0.02",
-          "unit": "mm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-22",
-      "name": "Spirit Level 600mm",
-      "description": "Professional 600mm aluminum spirit level with 3 vials. Accurate to 0.5mm/m. Shock-resistant acrylic vials. Magnetic base available separately.",
-      "stock": 40,
-      "price": 19.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-15",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/measure02.jpeg",
+      "image": "/assets/img/products/pliers01.jpeg",
       "specs": [
         {
           "name": "Length",
-          "value": "600",
-          "unit": "mm"
+          "value": "6",
+          "unit": "\""
         },
         {
-          "name": "Accuracy",
-          "value": "0.5",
-          "unit": "mm/m"
+          "name": "Material",
+          "value": "Chrome Vanadium Steel",
+          "unit": ""
         },
         {
-          "name": "Vials",
-          "value": "3",
+          "name": "Grip",
+          "value": "Anti-slip",
           "unit": ""
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
     },
     {
-      "id": "prod-23",
-      "name": "Self-Leveling Laser Level",
-      "description": "Self-leveling cross-line laser level with horizontal and vertical beams. Visible up to 15m. Accurate to ±3mm at 10m. Includes tripod mount and carrying pouch.",
-      "stock": 20,
-      "price": 79.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-15",
+      "id": "prod-6",
+      "name": "Phillips Screwdriver Set (6pc)",
+      "description": "6-piece Phillips head screwdriver set with sizes PH0 through PH4. Magnetic tips for easy screw placement. Ergonomic non-slip handles in bright orange.",
+      "stock": 80,
+      "price": 11.99,
+      "brand_id": "brand-5",
+      "category_id": "cat-4",
       "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "B",
-      "image": "/assets/img/products/measure03.jpeg",
+      "is_rental": false,
+      "co2_rating": "A",
+      "image": "/assets/img/products/screwdriver01.jpeg",
       "specs": [
         {
-          "name": "Range",
-          "value": "15",
-          "unit": "m"
+          "name": "Pieces",
+          "value": "6",
+          "unit": ""
         },
         {
-          "name": "Accuracy",
-          "value": "±3",
-          "unit": "mm @ 10m"
+          "name": "Sizes",
+          "value": "PH0-PH4",
+          "unit": ""
         },
         {
-          "name": "Beam Type",
-          "value": "Cross-line",
+          "name": "Handle",
+          "value": "Ergonomic non-slip",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-16",
+      "name": "Random Orbital Sander 125mm",
+      "description": "300W random orbital sander with 125mm pad and dust collection bag. Variable speed from 7,000-12,000 OPM. Compatible with hook-and-loop sanding discs.",
+      "stock": 28,
+      "price": 49.99,
+      "brand_id": "brand-2",
+      "category_id": "cat-10",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "C",
+      "image": "/assets/img/products/sander01.jpeg",
+      "specs": [
+        {
+          "name": "Power",
+          "value": "300",
+          "unit": "W"
+        },
+        {
+          "name": "Pad Diameter",
+          "value": "125",
+          "unit": "mm"
+        },
+        {
+          "name": "OPM Range",
+          "value": "7000-12000",
           "unit": ""
         }
       ],
@@ -959,6 +740,125 @@
       "created_at": "2024-01-01T00:00:00Z"
     },
     {
+      "id": "prod-20",
+      "name": "Rolling Tool Cabinet 26\"",
+      "description": "26-inch 5-drawer rolling tool cabinet with ball-bearing slides and central locking. Heavy-duty steel construction. 4 castors (2 locking). 400 kg load capacity.",
+      "stock": 8,
+      "price": 249.99,
+      "brand_id": "brand-3",
+      "category_id": "cat-11",
+      "is_location_offer": false,
+      "is_rental": true,
+      "co2_rating": "E",
+      "image": "/assets/img/products/toolcabinet02.jpeg",
+      "specs": [
+        {
+          "name": "Width",
+          "value": "26",
+          "unit": "\""
+        },
+        {
+          "name": "Drawers",
+          "value": "5",
+          "unit": ""
+        },
+        {
+          "name": "Load Capacity",
+          "value": "400",
+          "unit": "kg"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-3",
+      "name": "Rubber Mallet",
+      "description": "16oz rubber mallet with a durable white rubber head. Safe for use on wood surfaces, tiles, and soft materials without leaving marks.",
+      "stock": 40,
+      "price": 9.99,
+      "brand_id": "brand-1",
+      "category_id": "cat-2",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "A",
+      "image": "/assets/img/products/hammer03.jpeg",
+      "specs": [
+        {
+          "name": "Weight",
+          "value": "16",
+          "unit": "oz"
+        },
+        {
+          "name": "Head Material",
+          "value": "Rubber",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-23",
+      "name": "Self-Leveling Laser Level",
+      "description": "Self-leveling cross-line laser level with horizontal and vertical beams. Visible up to 15m. Accurate to ±3mm at 10m. Includes tripod mount and carrying pouch.",
+      "stock": 20,
+      "price": 79.99,
+      "brand_id": "brand-4",
+      "category_id": "cat-15",
+      "is_location_offer": false,
+      "is_rental": true,
+      "co2_rating": "B",
+      "image": "/assets/img/products/measure03.jpeg",
+      "specs": [
+        {
+          "name": "Range",
+          "value": "15",
+          "unit": "m"
+        },
+        {
+          "name": "Accuracy",
+          "value": "±3",
+          "unit": "mm @ 10m"
+        },
+        {
+          "name": "Beam Type",
+          "value": "Cross-line",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-22",
+      "name": "Spirit Level 600mm",
+      "description": "Professional 600mm aluminum spirit level with 3 vials. Accurate to 0.5mm/m. Shock-resistant acrylic vials. Magnetic base available separately.",
+      "stock": 40,
+      "price": 19.99,
+      "brand_id": "brand-4",
+      "category_id": "cat-15",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "A",
+      "image": "/assets/img/products/measure02.jpeg",
+      "specs": [
+        {
+          "name": "Length",
+          "value": "600",
+          "unit": "mm"
+        },
+        {
+          "name": "Accuracy",
+          "value": "0.5",
+          "unit": "mm/m"
+        },
+        {
+          "name": "Vials",
+          "value": "3",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
       "id": "prod-25",
       "name": "Stud Finder with AC Detection",
       "description": "Electronic stud finder detects wood/metal studs and live AC wires. LCD display with audio alert. Deep scan mode finds studs up to 38mm deep. 9V battery included.",
@@ -984,6 +884,125 @@
         {
           "name": "Battery",
           "value": "9V",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-17",
+      "name": "Toolbox 20\" Steel",
+      "description": "Sturdy 20-inch steel toolbox with cantilever tray and two-tier storage. Rust-resistant powder-coat finish. Large capacity for storing hand tools and accessories.",
+      "stock": 30,
+      "price": 39.99,
+      "brand_id": "brand-3",
+      "category_id": "cat-12",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "C",
+      "image": "/assets/img/products/toolcabinet01.jpeg",
+      "specs": [
+        {
+          "name": "Size",
+          "value": "20",
+          "unit": "\""
+        },
+        {
+          "name": "Material",
+          "value": "Steel",
+          "unit": ""
+        },
+        {
+          "name": "Capacity",
+          "value": "35",
+          "unit": "L"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-10",
+      "name": "Utility Knife with 10 Blades",
+      "description": "Heavy-duty retractable utility knife with ergonomic rubber grip handle. Includes 10 replacement SK5 steel blades. Auto-lock blade mechanism for safety.",
+      "stock": 90,
+      "price": 7.99,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "A",
+      "image": "/assets/img/products/fasteners01.jpeg",
+      "specs": [
+        {
+          "name": "Blade Material",
+          "value": "SK5 Steel",
+          "unit": ""
+        },
+        {
+          "name": "Replacement Blades",
+          "value": "10",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-19",
+      "name": "Wall Mount Tool Organizer",
+      "description": "Steel wall-mount tool organizer panel (600x400mm) with 24 hooks. Powder-coated finish. Easy installation with all mounting hardware included. Great for garage organization.",
+      "stock": 25,
+      "price": 49.99,
+      "brand_id": "brand-3",
+      "category_id": "cat-11",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "B",
+      "image": "/assets/img/products/workbench01.jpeg",
+      "specs": [
+        {
+          "name": "Dimensions",
+          "value": "600x400",
+          "unit": "mm"
+        },
+        {
+          "name": "Hooks",
+          "value": "24",
+          "unit": ""
+        },
+        {
+          "name": "Max Load",
+          "value": "30",
+          "unit": "kg"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-8",
+      "name": "Wood Chisel Set (4pc)",
+      "description": "Professional 4-piece wood chisel set with high-carbon steel blades and solid ash handles. Includes 6mm, 12mm, 19mm, and 25mm chisels. Sharp from the factory.",
+      "stock": 25,
+      "price": 29.99,
+      "brand_id": "brand-1",
+      "category_id": "cat-5",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "B",
+      "image": "/assets/img/products/chisels01.jpeg",
+      "specs": [
+        {
+          "name": "Pieces",
+          "value": "4",
+          "unit": ""
+        },
+        {
+          "name": "Blade Sizes",
+          "value": "6, 12, 19, 25",
+          "unit": "mm"
+        },
+        {
+          "name": "Steel",
+          "value": "High-carbon",
           "unit": ""
         }
       ],
