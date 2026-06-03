@@ -35,7 +35,8 @@
       "state": "IL",
       "country": "US",
       "postal_code": "62701",
-      "failed_login_attempts": 3,
+      "failed_login_attempts": 0,
+      "locked": false,
       "created_at": "2024-01-05T00:00:00Z"
     },
     {
@@ -102,7 +103,7 @@
       "email": "roya.tata@gmail.com",
       "password": "$2a$10$S3xi7I6dDoTdgJ0nSE1d0ezMazN9Gdo0sYPbfzPEYf2gzAkJVXpdS",
       "role": "user",
-      "enabled": false,
+      "enabled": true,
       "phone": "",
       "dob": "",
       "street": "",
@@ -199,6 +200,18 @@
       "name": "Unique Brand 1780487821040",
       "slug": "unique-brand-1780487821040",
       "created_at": "2026-06-03T11:57:03.303Z"
+    },
+    {
+      "id": "brand-5eedb7ef-7994-435d-a00e-b0012162318f",
+      "name": "Brand API 1780490343990",
+      "slug": "brand-api-1780490343990",
+      "created_at": "2026-06-03T12:39:04.002Z"
+    },
+    {
+      "id": "brand-e37622d8-e38d-48c6-8c13-9ceb55138634",
+      "name": "Brand API 1780490359437",
+      "slug": "brand-api-1780490359437",
+      "created_at": "2026-06-03T12:39:19.446Z"
     }
   ],
   "categories": [
@@ -317,682 +330,6 @@
   ],
   "products": [
     {
-      "id": "prod-9",
-      "name": "Adjustable Wrench 10\"",
-      "description": "10-inch adjustable wrench with wide jaw opening of up to 32mm. Smooth jaw adjustment mechanism. Drop-forged chrome vanadium steel for durability.",
-      "stock": 55,
-      "price": 16.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-1",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/wrench01.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "10",
-          "unit": "\""
-        },
-        {
-          "name": "Max Jaw Opening",
-          "value": "32",
-          "unit": "mm"
-        },
-        {
-          "name": "Material",
-          "value": "Chrome Vanadium",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-15",
-      "name": "Angle Grinder 115mm 850W",
-      "description": "850W angle grinder with 115mm disc and tool-free disc changing. Side handle for two-handed operation. Suitable for cutting, grinding, and polishing metal and stone.",
-      "stock": 22,
-      "price": 59.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-9",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "D",
-      "image": "/assets/img/products/sander03.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "850",
-          "unit": "W"
-        },
-        {
-          "name": "Disc Diameter",
-          "value": "115",
-          "unit": "mm"
-        },
-        {
-          "name": "No-load Speed",
-          "value": "11000",
-          "unit": "rpm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-2",
-      "name": "Ball Peen Hammer 12oz",
-      "description": "Professional-grade 12oz ball peen hammer with a hardened steel head and hickory wood handle. Ideal for metalworking, shaping, and striking chisels.",
-      "stock": 35,
-      "price": 19.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-2",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "C",
-      "image": "/assets/img/products/hammer02.jpeg",
-      "specs": [
-        {
-          "name": "Weight",
-          "value": "12",
-          "unit": "oz"
-        },
-        {
-          "name": "Handle Length",
-          "value": "305",
-          "unit": "mm"
-        },
-        {
-          "name": "Material",
-          "value": "Hickory",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-13",
-      "name": "Circular Saw 7-1/4\"",
-      "description": "Powerful 1800W circular saw with 7-1/4\" blade and 0-56° bevel adjustment. Includes a carbide-tipped 24-tooth blade. Dust blower keeps cutting line clear.",
-      "stock": 12,
-      "price": 129.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-8",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "E",
-      "image": "/assets/img/products/saw01.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "1800",
-          "unit": "W"
-        },
-        {
-          "name": "Blade Diameter",
-          "value": "7-1/4",
-          "unit": "\""
-        },
-        {
-          "name": "Max Cutting Depth (90°)",
-          "value": "65",
-          "unit": "mm"
-        },
-        {
-          "name": "Bevel Angle",
-          "value": "0-56",
-          "unit": "°"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-1",
-      "name": "Claw Hammer 16oz",
-      "description": "A versatile 16oz claw hammer with fiberglass handle for reduced vibration. Perfect for framing, nailing, and demolition work. The curved claw allows easy nail removal.",
-      "stock": 50,
-      "price": 12.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-2",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/hammer01.jpeg",
-      "specs": [
-        {
-          "name": "Weight",
-          "value": "16",
-          "unit": "oz"
-        },
-        {
-          "name": "Handle Length",
-          "value": "340",
-          "unit": "mm"
-        },
-        {
-          "name": "Material",
-          "value": "Fiberglass",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-5",
-      "name": "Combination Pliers 8\"",
-      "description": "Heavy-duty 8\" combination pliers for gripping, bending, and cutting wire. Features ergonomic handles with soft-grip inserts for maximum comfort.",
-      "stock": 45,
-      "price": 14.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-3",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/pliers02.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "8",
-          "unit": "\""
-        },
-        {
-          "name": "Material",
-          "value": "Drop Forged Steel",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-11",
-      "name": "Cordless Drill 18V",
-      "description": "18V cordless drill/driver with 13mm keyless chuck and 2-speed gearbox. Includes 2x 2.0Ah lithium batteries and charger. 21 torque settings for precision control.",
-      "stock": 20,
-      "price": 89.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-7",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "C",
-      "image": "/assets/img/products/drill01.jpeg",
-      "specs": [
-        {
-          "name": "Voltage",
-          "value": "18",
-          "unit": "V"
-        },
-        {
-          "name": "Chuck",
-          "value": "13",
-          "unit": "mm"
-        },
-        {
-          "name": "Torque Settings",
-          "value": "21",
-          "unit": ""
-        },
-        {
-          "name": "Battery",
-          "value": "2x 2.0Ah Li-Ion",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-21",
-      "name": "Digital Vernier Caliper",
-      "description": "150mm digital vernier caliper with large LCD display. Measures internal, external, depth, and step dimensions. Resolution 0.01mm. Auto power-off. Stainless steel construction.",
-      "stock": 50,
-      "price": 34.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-14",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/measure01.jpeg",
-      "specs": [
-        {
-          "name": "Range",
-          "value": "0-150",
-          "unit": "mm"
-        },
-        {
-          "name": "Resolution",
-          "value": "0.01",
-          "unit": "mm"
-        },
-        {
-          "name": "Accuracy",
-          "value": "±0.02",
-          "unit": "mm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-7f531fd3-45f8-40d2-8121-59101374a172",
-      "name": "Drill-Machine-1780486017361",
-      "description": "A powerful professional drill machine for heavy duty work.",
-      "stock": 10,
-      "price": 245,
-      "brand_id": "brand-1",
-      "category_id": "cat-1",
-      "is_rental": true,
-      "is_location_offer": false,
-      "co2_rating": "C",
-      "image": "https://helpers.com/drill.jpg",
-      "specs": [],
-      "created_at": "2026-06-03T11:27:00.713Z"
-    },
-    {
-      "id": "prod-7",
-      "name": "Flathead Screwdriver Set (5pc)",
-      "description": "5-piece flathead screwdriver set with blade widths from 3mm to 10mm. Hardened steel blades with precision tips. Great for electronics and general repair.",
-      "stock": 70,
-      "price": 10.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-4",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/screwdriver02.jpeg",
-      "specs": [
-        {
-          "name": "Pieces",
-          "value": "5",
-          "unit": ""
-        },
-        {
-          "name": "Blade Widths",
-          "value": "3-10",
-          "unit": "mm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-12",
-      "name": "Hammer Drill 800W",
-      "description": "Corded 800W hammer drill with variable speed trigger and depth stop. Ideal for drilling into concrete, brick, and masonry. SDS+ chuck for easy bit changes.",
-      "stock": 15,
-      "price": 109.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-7",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "D",
-      "image": "/assets/img/products/drill02.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "800",
-          "unit": "W"
-        },
-        {
-          "name": "Chuck Type",
-          "value": "SDS+",
-          "unit": ""
-        },
-        {
-          "name": "Max Drilling Diameter (Concrete)",
-          "value": "26",
-          "unit": "mm"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-18",
-      "name": "Heavy Duty Tool Bag 18\"",
-      "description": "18-inch canvas tool bag with reinforced bottom and 34 interior/exterior pockets. Rubber feet for stability. Suitable for electricians, plumbers, and general tradespeople.",
-      "stock": 45,
-      "price": 34.99,
-      "brand_id": "brand-3",
-      "category_id": "cat-13",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/toolbelt01.jpeg",
-      "specs": [
-        {
-          "name": "Size",
-          "value": "18",
-          "unit": "\""
-        },
-        {
-          "name": "Pockets",
-          "value": "34",
-          "unit": ""
-        },
-        {
-          "name": "Material",
-          "value": "Canvas",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-14",
-      "name": "Jigsaw 600W",
-      "description": "Variable speed 600W jigsaw with pendulum action for faster cuts. Accepts T-shank blades. Orbital action for cutting curves in wood, metal, and plastic.",
-      "stock": 18,
-      "price": 79.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-8",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "D",
-      "image": "/assets/img/products/saw02.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "600",
-          "unit": "W"
-        },
-        {
-          "name": "Stroke Length",
-          "value": "26",
-          "unit": "mm"
-        },
-        {
-          "name": "Blade Type",
-          "value": "T-Shank",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-4",
-      "name": "Long Nose Pliers 6\"",
-      "description": "Precision long nose pliers with spring-loaded action for reduced hand fatigue. Excellent for electrical work, jewelry making, and reaching tight spaces.",
-      "stock": 60,
-      "price": 9.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-3",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "B",
-      "image": "/assets/img/products/pliers01.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "6",
-          "unit": "\""
-        },
-        {
-          "name": "Material",
-          "value": "Chrome Vanadium Steel",
-          "unit": ""
-        },
-        {
-          "name": "Grip",
-          "value": "Anti-slip",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-6",
-      "name": "Phillips Screwdriver Set (6pc)",
-      "description": "6-piece Phillips head screwdriver set with sizes PH0 through PH4. Magnetic tips for easy screw placement. Ergonomic non-slip handles in bright orange.",
-      "stock": 80,
-      "price": 11.99,
-      "brand_id": "brand-5",
-      "category_id": "cat-4",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/screwdriver01.jpeg",
-      "specs": [
-        {
-          "name": "Pieces",
-          "value": "6",
-          "unit": ""
-        },
-        {
-          "name": "Sizes",
-          "value": "PH0-PH4",
-          "unit": ""
-        },
-        {
-          "name": "Handle",
-          "value": "Ergonomic non-slip",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-16",
-      "name": "Random Orbital Sander 125mm",
-      "description": "300W random orbital sander with 125mm pad and dust collection bag. Variable speed from 7,000-12,000 OPM. Compatible with hook-and-loop sanding discs.",
-      "stock": 28,
-      "price": 49.99,
-      "brand_id": "brand-2",
-      "category_id": "cat-10",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "C",
-      "image": "/assets/img/products/sander01.jpeg",
-      "specs": [
-        {
-          "name": "Power",
-          "value": "300",
-          "unit": "W"
-        },
-        {
-          "name": "Pad Diameter",
-          "value": "125",
-          "unit": "mm"
-        },
-        {
-          "name": "OPM Range",
-          "value": "7000-12000",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-24",
-      "name": "Retractable Tape Measure 8m",
-      "description": "8m/26ft retractable tape measure with standout capability of 3m. Wide blade with dual graduations (metric/imperial). Belt clip included. Shock-resistant rubber casing.",
-      "stock": 100,
-      "price": 8.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-16",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/measure04.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "8",
-          "unit": "m"
-        },
-        {
-          "name": "Blade Width",
-          "value": "25",
-          "unit": "mm"
-        },
-        {
-          "name": "Standout",
-          "value": "3",
-          "unit": "m"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-20",
-      "name": "Rolling Tool Cabinet 26\"",
-      "description": "26-inch 5-drawer rolling tool cabinet with ball-bearing slides and central locking. Heavy-duty steel construction. 4 castors (2 locking). 400 kg load capacity.",
-      "stock": 8,
-      "price": 249.99,
-      "brand_id": "brand-3",
-      "category_id": "cat-11",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "E",
-      "image": "/assets/img/products/toolcabinet02.jpeg",
-      "specs": [
-        {
-          "name": "Width",
-          "value": "26",
-          "unit": "\""
-        },
-        {
-          "name": "Drawers",
-          "value": "5",
-          "unit": ""
-        },
-        {
-          "name": "Load Capacity",
-          "value": "400",
-          "unit": "kg"
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-3",
-      "name": "Rubber Mallet",
-      "description": "16oz rubber mallet with a durable white rubber head. Safe for use on wood surfaces, tiles, and soft materials without leaving marks.",
-      "stock": 40,
-      "price": 9.99,
-      "brand_id": "brand-1",
-      "category_id": "cat-2",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/hammer03.jpeg",
-      "specs": [
-        {
-          "name": "Weight",
-          "value": "16",
-          "unit": "oz"
-        },
-        {
-          "name": "Head Material",
-          "value": "Rubber",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-23",
-      "name": "Self-Leveling Laser Level",
-      "description": "Self-leveling cross-line laser level with horizontal and vertical beams. Visible up to 15m. Accurate to ±3mm at 10m. Includes tripod mount and carrying pouch.",
-      "stock": 20,
-      "price": 79.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-15",
-      "is_location_offer": false,
-      "is_rental": true,
-      "co2_rating": "B",
-      "image": "/assets/img/products/measure03.jpeg",
-      "specs": [
-        {
-          "name": "Range",
-          "value": "15",
-          "unit": "m"
-        },
-        {
-          "name": "Accuracy",
-          "value": "±3",
-          "unit": "mm @ 10m"
-        },
-        {
-          "name": "Beam Type",
-          "value": "Cross-line",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-22",
-      "name": "Spirit Level 600mm",
-      "description": "Professional 600mm aluminum spirit level with 3 vials. Accurate to 0.5mm/m. Shock-resistant acrylic vials. Magnetic base available separately.",
-      "stock": 40,
-      "price": 19.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-15",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/measure02.jpeg",
-      "specs": [
-        {
-          "name": "Length",
-          "value": "600",
-          "unit": "mm"
-        },
-        {
-          "name": "Accuracy",
-          "value": "0.5",
-          "unit": "mm/m"
-        },
-        {
-          "name": "Vials",
-          "value": "3",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-25",
-      "name": "Stud Finder with AC Detection",
-      "description": "Electronic stud finder detects wood/metal studs and live AC wires. LCD display with audio alert. Deep scan mode finds studs up to 38mm deep. 9V battery included.",
-      "stock": 35,
-      "price": 29.99,
-      "brand_id": "brand-4",
-      "category_id": "cat-14",
-      "is_location_offer": false,
-      "is_rental": false,
-      "co2_rating": "A",
-      "image": "/assets/img/products/wrench03.jpeg",
-      "specs": [
-        {
-          "name": "Scan Depth",
-          "value": "38",
-          "unit": "mm"
-        },
-        {
-          "name": "AC Detection",
-          "value": "Yes",
-          "unit": ""
-        },
-        {
-          "name": "Battery",
-          "value": "9V",
-          "unit": ""
-        }
-      ],
-      "created_at": "2024-01-01T00:00:00Z"
-    },
-    {
-      "id": "prod-9beecf3c-c625-441d-a3d8-5b062ced1d96",
-      "name": "Test-Product-1780486881098",
-      "description": "High quality industrial product.",
-      "stock": 10,
-      "price": 199,
-      "brand_id": "brand-1",
-      "category_id": "cat-1",
-      "is_rental": false,
-      "is_location_offer": false,
-      "co2_rating": "C",
-      "image": "https://placehold.co/300x200/cccccc/333333?text=Test-Product-1780486881098",
-      "specs": [],
-      "created_at": "2026-06-03T11:41:24.991Z"
-    },
-    {
       "id": "prod-ab85509c-8b75-4e9a-bfdf-016ad6c77776",
       "name": "Test-Product-1780486935786",
       "description": "High quality industrial product.",
@@ -1049,6 +386,68 @@
           "name": "Capacity",
           "value": "35",
           "unit": "L"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-9",
+      "name": "Updated Product 1780490537899",
+      "description": "10-inch adjustable wrench with wide jaw opening of up to 32mm. Smooth jaw adjustment mechanism. Drop-forged chrome vanadium steel for durability.",
+      "stock": 55,
+      "price": 99.99,
+      "brand_id": "brand-1",
+      "category_id": "cat-1",
+      "is_location_offer": false,
+      "is_rental": false,
+      "co2_rating": "B",
+      "image": "/assets/img/products/wrench01.jpeg",
+      "specs": [
+        {
+          "name": "Length",
+          "value": "10",
+          "unit": "\""
+        },
+        {
+          "name": "Max Jaw Opening",
+          "value": "32",
+          "unit": "mm"
+        },
+        {
+          "name": "Material",
+          "value": "Chrome Vanadium",
+          "unit": ""
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "prod-15",
+      "name": "Updated Product 1780490546176",
+      "description": "850W angle grinder with 115mm disc and tool-free disc changing. Side handle for two-handed operation. Suitable for cutting, grinding, and polishing metal and stone.",
+      "stock": 22,
+      "price": 99.99,
+      "brand_id": "brand-2",
+      "category_id": "cat-9",
+      "is_location_offer": false,
+      "is_rental": true,
+      "co2_rating": "D",
+      "image": "/assets/img/products/sander03.jpeg",
+      "specs": [
+        {
+          "name": "Power",
+          "value": "850",
+          "unit": "W"
+        },
+        {
+          "name": "Disc Diameter",
+          "value": "115",
+          "unit": "mm"
+        },
+        {
+          "name": "No-load Speed",
+          "value": "11000",
+          "unit": "rpm"
         }
       ],
       "created_at": "2024-01-01T00:00:00Z"
