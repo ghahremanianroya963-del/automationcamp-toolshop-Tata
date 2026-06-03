@@ -35,7 +35,7 @@
       "state": "IL",
       "country": "US",
       "postal_code": "62701",
-      "failed_login_attempts": 2,
+      "failed_login_attempts": 3,
       "created_at": "2024-01-05T00:00:00Z"
     },
     {
@@ -1317,6 +1317,17 @@
         }
       ],
       "created_at": "2024-04-11T08:00:00Z"
+    },
+    {
+      "id": "msg-1e781e38-ee64-46d3-92f1-0c6dba235eac",
+      "user_id": null,
+      "name": "Automation Guest",
+      "email": "guest@example.com",
+      "subject": "Cypress contact form test",
+      "message": "This is a guest message submitted by Cypress.",
+      "status": "NEW",
+      "replies": [],
+      "created_at": "2026-06-03T08:16:15.734Z"
     }
   ]
 }
